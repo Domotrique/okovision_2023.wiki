@@ -1,4 +1,6 @@
-![Setup](https://github.com/Domotrique/okovision_2023/assets/148430940/a80681b0-fe98-47a1-b5b5-c9348b3f4421)
+
+![image](https://github.com/Domotrique/okovision_2023/assets/148430940/70c6ec40-2081-4541-b5f2-d465a609e747)
+
 In this page, you need to setup all the parameters to have the smoothest experience.
 
 ## Database connection
